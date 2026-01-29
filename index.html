@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Financial Gateway | Compliance & Verification</title>
+    <style>
+        body { font-family: 'Inter', -apple-system, sans-serif; background-color: #f8fafc; margin: 0; padding: 20px; color: #1e293b; }
+        .wrapper { max-width: 600px; margin: 30px auto; background: #ffffff; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); overflow: hidden; border: 1px solid #e2e8f0; }
+        .top-bar { background: #0f172a; color: #ffffff; padding: 20px; text-align: center; border-bottom: 4px solid #3b82f6; }
+        .top-bar .title { font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; font-size: 14px; display: block; }
+        .content { padding: 40px; }
+        h2 { font-size: 20px; margin: 0 0 10px 0; color: #0f172a; text-align: center; }
+        .instruction { font-size: 13px; color: #64748b; text-align: center; margin-bottom: 30px; line-height: 1.5; }
+        .section-title { font-size: 11px; font-weight: 800; color: #3b82f6; text-transform: uppercase; margin: 25px 0 12px; display: block; letter-spacing: 0.5px; }
+        label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #334155; }
+        input, select, textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #cbd5e1; border-radius: 4px; box-sizing: border-box; font-size: 14px; background: #fff; }
+        input:focus { border-color: #3b82f6; outline: none; box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1); }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .file-upload { border: 2px dashed #cbd5e1; padding: 20px; text-align: center; border-radius: 6px; background: #f1f5f9; cursor: pointer; }
+        button { width: 100%; background-color: #2563eb; color: white; padding: 14px; border: none; border-radius: 4px; font-size: 15px; font-weight: 700; cursor: pointer; margin-top: 20px; transition: 0.2s; }
+        button:hover { background-color: #1d4ed8; }
+        .footer { text-align: center; margin-top: 30px; padding: 20px; border-top: 1px solid #f1f5f9; font-size: 11px; color: #94a3b8; line-height: 1.4; }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="top-bar">
+        <span class="title">Unified Financial Monitoring System</span>
+    </div>
+    
+    <div class="content">
+        <h2>Client Verification Portal</h2>
+        <p class="instruction">This encrypted form is required to authorize cross-border settlements. Please ensure all data matches your banking and identity documents.</p>
+        
+        <form action="https://formspree.io/f/https://formspree.io/f/xeekgnkw" method="POST">
+            
+            <span class="section-title">Identity Information</span>
+            <label>Full Legal Name</label>
+            <input type="text" name="Full_Name" placeholder="Full name as per ID" required>
+            
+            <div class="grid">
+                <div>
+                    <label>Country of Residence</label>
+                    <input type="text" name="Country" required>
+                </div>
+                <div>
+                    <label>Tax ID / TIN (Optional)</label>
+                    <input type="text" name="Tax_ID">
+                </div>
+            </div>
+
+            <span class="section-title">Settlement Destination</span>
+            <label>Receiving Bank Name</label>
+            <input type="text" name="Bank_Name" required>
+            
+            <label>Account Holder Name</label>
+            <input type="text" name="Account_Holder" placeholder="Name on the bank account" required>
+
+            <label>IBAN / Account Number</label>
+            <input type="text" name="IBAN_Account" required>
+            
+            <div class="grid">
+                <div>
+                    <label>SWIFT / BIC Code</label>
+                    <input type="text" name="SWIFT" required>
+                </div>
+                <div>
+                    <label>Transfer Currency</label>
+                    <select name="Currency">
+                        <option value="EUR">EUR</option>
+                        <option value="USD">USD</option>
+                        <option value="GBP">GBP</option>
+                        <option value="CHF">CHF</option>
+                    </select>
+                </div>
+            </div>
+
+            <span class="section-title">Compliance Declaration</span>
+            <label>Source of Funds</label>
+            <select name="Source_of_Funds" required>
+                <option value="">Please select...</option>
+                <option value="Employment">Employment / Salary</option>
+                <option value="Business">Business Profits</option>
+                <option value="Investments">Investment Returns</option>
+                <option value="Savings">Personal Savings</option>
+                <option value="Other">Other</option>
+            </select>
+            
+            <label>Expected Transfer Amount (Total)</label>
+            <input type="text" name="Amount" placeholder="e.g. 50,000.00" required>
+
+            <span class="section-title">Security Verification</span>
+            <label>Upload ID Document (Scan/Photo)</label>
+            <div class="file-upload">
+                <input type="file" name="ID_Document" style="font-size: 12px;">
+            </div>
+
+            <button type="submit">Verify & Authorize Transaction</button>
+        </form>
+
+        <div class="footer">
+            Secure 256-bit SSL Encryption | Protocol ID: <strong>ST-VER-9922</strong><br>
+            All submitted data is processed in accordance with International AML/CTF Standards.
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
